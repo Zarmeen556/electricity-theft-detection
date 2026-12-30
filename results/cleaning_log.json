@@ -1,0 +1,16 @@
+{
+  "consumers_raw": 42372,
+  "theft_raw": 3615,
+  "days": 1034,
+  "missing_share": 0.25639920234905683,
+  "removed_no_readings": 5,
+  "removed_conflicting_labels": 492,
+  "removed_duplicates": 386,
+  "spikes_capped": 1650,
+  "removed_short_history": 119,
+  "set_aside_never_used": 1223,
+  "never_used_theft": 15,
+  "consumers_clean": 40147,
+  "theft_clean": 3553,
+  "months": 34
+}

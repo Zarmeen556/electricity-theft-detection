@@ -1,0 +1,26 @@
+{
+  "Decision Tree": {
+    "max_depth": 7,
+    "min_samples_leaf": 30
+  },
+  "Logistic Regression": {
+    "C": 0.01
+  },
+  "Random Forest": {
+    "max_features": 0.2,
+    "min_samples_leaf": 8
+  },
+  "SVM": {
+    "C": 2.0,
+    "gamma": 0.03
+  },
+  "XGBoost": {
+    "max_depth": 4,
+    "learning_rate": 0.04,
+    "n_estimators": 600,
+    "min_child_weight": 5
+  },
+  "Isolation Forest": {
+    "max_samples": 512
+  }
+}

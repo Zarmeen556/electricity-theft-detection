@@ -1,0 +1,63 @@
+ELECTRICITY THEFT DETECTION USING MACHINE LEARNING
+Zarmeen Abdullah
+
+HOW TO OPEN THE DASHBOARD (Windows)
+1. Right-click the zip file and choose "Extract All". Do not run it from inside the zip.
+2. Install Python 3.11 if you do not have it:
+   https://www.python.org/downloads/release/python-3119/
+   On the first install screen, tick "Add python.exe to PATH".
+3. Open the extracted folder and double-click run_app.bat.
+   The first start needs internet and takes several minutes. Keep the black window open.
+   If Windows shows a blue warning, choose "More info", then "Run anyway".
+4. The dashboard opens in your browser. The sample data is already loaded.
+5. To stop it, close the black window.
+
+THE AI ASSISTANT (optional)
+The page "Ask a question" is a chat: ask anything, or ask about the file, one consumer or the project.
+Choose "This project" at the top of that page to ask about the inside: files, code, settings, steps.
+   For example: "Show the code of the risk score" or "Which settings does each model use?"
+General answers are not checked and can be wrong. The model works without internet.
+"Explain in plain words" on the page "Look at one consumer" does the same for that consumer.
+For written AI answers, do this once (free, no account or key):
+1. Install Ollama from https://ollama.com/download
+2. Open Command Prompt and type:  ollama pull llama3.2:3b     (about 2 GB)
+Other models you install in Ollama appear in the list on the page.
+Without Ollama the page still answers questions about the file and the project with exact facts.
+
+WHAT TO LOOK AT
+docs\Project_Report.docx            the full report (read this first; PDF copy beside it)
+notebooks\theft_detection.ipynb     the whole project step by step, with results
+results\figures                     all the charts, ready for slides
+README.md                           technical notes and how to use your own data
+
+BEFORE YOU SUBMIT
+- Read the whole report. You will be asked about it.
+- Check the front page of the report. Your roll number is not on it; add it if it is needed.
+- Check your department's rules on AI help: this project was built with an AI assistant (Claude).
+- The Nagi et al. paper is from 2010, not 2009 as the proposal says. The report has the right year.
+- The presentation slides are a separate file, not in this zip.
+
+QUESTIONS YOU SHOULD BE READY FOR
+Which dataset?
+   State Grid Corporation of China: 42,372 real consumers, 3,615 labelled as theft.
+Which model is best?
+   XGBoost, with ROC-AUC 0.78. Random Forest is almost the same (0.77).
+Why is accuracy (90%) not the main result?
+   Only about 9% of consumers are theft cases, so a model that always says "normal"
+   would score about 91% and catch nobody. Precision, recall and ROC-AUC tell more.
+Is everyone rated High a thief?
+   No. About 40% of them are labelled theft, against about 9% of all consumers.
+   The score says who to inspect first. It is not proof.
+How did Isolation Forest do?
+   Close to guessing (ROC-AUC 0.56). It never sees the theft labels, and unusual
+   use is often not theft.
+Where is it weak?
+   Low-use consumers: only 3 of 135 theft cases were rated High.
+What does the AI assistant (LLM) do?
+   It is a chat with Llama 3.2, a small model that runs on your own computer. It can answer any
+   question. It does NOT detect theft or set the score; XGBoost does. For questions about the
+   data the program gives it the facts and removes sentences with other numbers.
+   General answers are not checked. It can be wrong.
+   It was not in the approved proposal, so tell your supervisor it is an extra.
+Can it be used in Pakistan as it is?
+   No. It learned from Chinese data and must be retrained on local data first.

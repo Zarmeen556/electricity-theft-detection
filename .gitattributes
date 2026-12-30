@@ -1,0 +1,2 @@
+# Keep Windows line endings, so run_app.bat also works after a download from GitHub
+*.bat -text
